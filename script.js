@@ -13,7 +13,7 @@ const products = [
         category: "hleb",
         label: "Hleb",
         description: "Mekana sredina i zlatna, hrskava korica.",
-        image: "https://images.unsplash.com/photo-1575334061747-0a025e28b430?auto=format&fit=crop&w=700&q=85"
+        image: "slike/hleb.jpg"
     },
 
     {
@@ -22,7 +22,7 @@ const products = [
         category: "hleb",
         label: "Hleb",
         description: "Pun ukus pažljivo odabranih žitarica.",
-        image: "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=700&q=85"
+        image: "slike/integralni-hleb.jpg"
     },
 
     {
@@ -49,7 +49,7 @@ const products = [
         category: "specijaliteti",
         label: "Specijaliteti",
         description: "Slojevi tankog testa i sočan, kremast nadev.",
-        image: "https://images.unsplash.com/photo-1507652313519-d4e9174996dd?auto=format&fit=crop&w=700&q=85"
+        image: "slike/burek.jpg"
     },
 
     {
