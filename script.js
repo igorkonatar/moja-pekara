@@ -22,7 +22,7 @@ const products = [
         category: "hleb",
         label: "Hleb",
         description: "Pun ukus pažljivo odabranih žitarica.",
-        image: "slike/integralni-hleb.jpg"
+        image: "slike/integralni_hleb.jpg"
     },
 
     {
