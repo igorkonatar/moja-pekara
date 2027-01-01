@@ -1,160 +1,1510 @@
 <!DOCTYPE html>
 <html lang="sr">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#fff8ef">
-  <title>Moja Pekara | Miris svežine. Ukus tradicije.</title>
-  <meta name="description" content="Otkrijte sveže pečen hleb, mirisno pecivo i domaće poslastice u Mojoj Pekari. Svakog dana pripremamo ukuse kojima se rado vraćate.">
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Moja Pekara — Miris svežine. Ukus tradicije.">
-  <meta property="og:description" content="Sveže pripremljen hleb, pecivo i poslastice, svakog dana.">
-  <meta property="og:image" content="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1200&q=85">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
+    <!-- OSNOVNA PODEŠAVANJA -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#FFF8EF">
+
+    <!-- SEO -->
+    <title>Moja Pekara | Miris svežine. Ukus tradicije.</title>
+
+    <meta name="description"
+        content="Otkrijte sveže pečen hleb, mirisno pecivo i domaće poslastice u Mojoj Pekari. Svakog dana pripremamo ukuse kojima se rado vraćate.">
+
+    <meta name="keywords"
+        content="pekara, svež hleb, pecivo, kroasani, burek, kolači, Moja Pekara">
+
+    <meta name="author" content="Moja Pekara">
+
+    <!-- OPEN GRAPH -->
+    <meta property="og:type" content="website">
+
+    <meta property="og:title"
+        content="Moja Pekara — Miris svežine. Ukus tradicije.">
+
+    <meta property="og:description"
+        content="Sveže pripremljen hleb, pecivo i poslastice, svakog dana.">
+
+    <meta property="og:image"
+        content="https://images.unsplash.com/photo-1575334061747-0a025e28b430?auto=format&fit=crop&w=1200&q=85">
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+        href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js" defer></script>
+
 </head>
+
+
 <body>
-  <a class="skip-link" href="#glavni-sadrzaj">Pređi na sadržaj</a>
-  <header class="site-header" id="vrh">
-    <nav class="nav container" aria-label="Glavna navigacija">
-      <a class="brand" href="#vrh" aria-label="Moja Pekara — početna">
-        <span class="brand-mark">M<span>·</span>P</span>
-        <span class="brand-name">MOJA <b>PEKARA</b><small>OD SRCA, SVAKOG DANA</small></span>
-      </a>
-      <button class="menu-toggle" aria-label="Otvori meni" aria-expanded="false" aria-controls="nav-links">
-        <span></span><span></span>
-      </button>
-      <div class="nav-links" id="nav-links">
-        <a href="#vrh">Početna</a><a href="#o-nama">O nama</a><a href="#ponuda">Proizvodi</a><a href="#galerija">Galerija</a><a href="#kontakt">Kontakt</a>
-        <a class="nav-cta" href="#ponuda">Pogledajte ponudu <span>↗</span></a>
-      </div>
-    </nav>
-  </header>
 
-  <main id="glavni-sadrzaj">
-    <section class="hero">
-      <div class="hero-photo" role="img" aria-label="Sveže pečen zanatski hleb na drvenom stolu"></div>
-      <div class="hero-shade"></div>
-      <div class="container hero-content">
-        <p class="eyebrow light"><span></span> DOBRO DOŠLI U MOJU PEKARU</p>
-        <h1>Miris svežine.<br><em>Ukus tradicije.</em></h1>
-        <p class="hero-copy">Svaki dan za vas pripremamo sveže pecivo, mirisni hleb i neodoljive poslastice, sa posebnom pažnjom prema svakom detalju.</p>
-        <div class="hero-actions"><a class="button button-light" href="#ponuda">Pogledajte našu ponudu <span>↗</span></a><a class="text-link light-link" href="#o-nama">Upoznajte našu priču <span>→</span></a></div>
-      </div>
-      <div class="hero-note"><span class="note-line"></span><span>SVEŽE PRIPREMLJENO<br>SVAKOG JUTRA</span></div>
-      <a class="scroll-cue" href="#o-nama" aria-label="Skroluj do sledeće sekcije">↓</a>
-    </section>
+    <!-- =====================================
+         NAVIGACIONA TRAKA
+    ====================================== -->
 
-    <section class="intro section-pad" id="o-nama">
-      <div class="container intro-grid">
-        <div class="intro-visual reveal">
-          <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=1000&q=85" alt="Ručna priprema svežeg peciva" loading="lazy">
-          <div class="image-stamp"><span>OD</span><strong>2008.</strong><span>SA VAMA</span></div>
-          <span class="image-caption">Mali trenuci. Veliki ukusi.</span>
-        </div>
-        <div class="intro-copy reveal">
-          <p class="eyebrow"><span></span> NAŠA PRIČA</p>
-          <h2>Više od pekare.<br><em>Naša svakodnevna tradicija.</em></h2>
-          <p class="lead">Verujemo da se najbolji dani često rađaju uz miris tek pečenog hleba.</p>
-          <p>U Mojoj Pekari svaki dan počinje rano, uz pažljivo mešenje testa, proverene recepte i odabrane sastojke. Spoj tradicionalnog pekarskog zanata i iskrene posvećenosti kvalitetu čini da svaki zalogaj ima svoj karakter.</p>
-          <p>Ne pravimo samo hleb i pecivo — stvaramo male svakodnevne rituale kojima se naši komšije i prijatelji rado vraćaju.</p>
-          <a class="under-link" href="#kontakt">Svratite da se upoznamo <span>↗</span></a>
-          <div class="signature">Sa ljubavlju, <b>Moja Pekara</b></div>
-        </div>
-      </div>
-    </section>
+    <a class="skip-link" href="#glavni-sadrzaj">
+        Pređi na sadržaj
+    </a>
 
-    <section class="products section-pad" id="ponuda">
-      <div class="container">
-        <div class="section-heading reveal">
-          <div><p class="eyebrow"><span></span> IZ NAŠE PEĆI</p><h2>Dobro jutro<br><em>počinje ovde.</em></h2></div>
-          <p>Od prvog jutarnjeg hleba do slatkog zalogaja za kraj dana — pronađite nešto što će vam ulepšati trenutak.</p>
-        </div>
-        <div class="filter-bar reveal" role="group" aria-label="Filtriraj proizvode">
-          <button class="filter active" data-filter="sve" aria-pressed="true">Sve zajedno <span>08</span></button>
-          <button class="filter" data-filter="hleb" aria-pressed="false">Hleb</button>
-          <button class="filter" data-filter="pecivo" aria-pressed="false">Pecivo</button>
-          <button class="filter" data-filter="slatko" aria-pressed="false">Slatki program</button>
-          <button class="filter" data-filter="specijaliteti" aria-pressed="false">Specijaliteti</button>
-        </div>
-        <div class="product-grid" id="product-grid" aria-live="polite"></div>
-        <p class="price-note">Cene su izražene u dinarima. Ponuda i dostupnost mogu se razlikovati tokom dana.</p>
-      </div>
-    </section>
 
-    <section class="why section-pad">
-      <div class="container">
-        <div class="center-heading reveal"><p class="eyebrow light"><span></span> MALI DETALJI, VELIKA RAZLIKA</p><h2>Zašto baš <em>mi?</em></h2><p>Dobrota se prepoznaje u svakom zalogaju.</p></div>
-        <div class="benefits">
-          <article class="benefit reveal"><span class="benefit-no">01</span><div class="benefit-icon">✳</div><h3>Sveže svakog dana</h3><p>Naši proizvodi pripremaju se svakodnevno kako bi do vas stigli sveži i ukusni.</p></article>
-          <article class="benefit reveal"><span class="benefit-no">02</span><div class="benefit-icon">◇</div><h3>Pažljivo birani sastojci</h3><p>Koristimo kvalitetne sastojke i vodimo računa o svakom detalju.</p></article>
-          <article class="benefit reveal"><span class="benefit-no">03</span><div class="benefit-icon">⌂</div><h3>Tradicija i kvalitet</h3><p>Negujemo proverene recepte i ukuse koji bude lepe uspomene.</p></article>
-          <article class="benefit reveal"><span class="benefit-no">04</span><div class="benefit-icon">♡</div><h3>Ljubazna usluga</h3><p>Svaki kupac zaslužuje prijatno iskustvo, toplu reč i osmeh.</p></article>
-        </div>
-      </div>
-    </section>
+    <header class="site-header" id="vrh">
 
-    <section class="gallery section-pad" id="galerija">
-      <div class="container">
-        <div class="section-heading reveal"><div><p class="eyebrow"><span></span> ZAVIRITE U NAŠ SVET</p><h2>Ukusi koji<br><em>govore sami.</em></h2></div><p>Mirisna korica, nežni slojevi i pažnja u svakom detalju. Pogledajte šta se svakog dana dešava u našoj pekari.</p></div>
-        <div class="gallery-grid">
-          <button class="gallery-item gallery-tall reveal" data-full="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1800&q=90" aria-label="Uvećaj fotografiju hleba"><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=900&q=80" alt="Sveže pečen zanatski hleb" loading="lazy"><span>01 / Hleb iz naše peći</span></button>
-          <button class="gallery-item reveal" data-full="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=1800&q=90" aria-label="Uvećaj fotografiju kroasana"><img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=80" alt="Zlatni puter kroasani" loading="lazy"><span>02 / Jutarnje pecivo</span></button>
-          <button class="gallery-item reveal" data-full="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=1800&q=90" aria-label="Uvećaj fotografiju kolača"><img src="https://images.unsplash.com/photo-1486427944299-d1955d23e34d?auto=format&fit=crop&w=900&q=80" alt="Domaće poslastice" loading="lazy"><span>03 / Slatki trenuci</span></button>
-          <button class="gallery-item reveal" data-full="https://images.unsplash.com/photo-1507652313519-d4e9174996dd?auto=format&fit=crop&w=1800&q=90" aria-label="Uvećaj fotografiju pripreme"><img src="https://images.unsplash.com/photo-1507652313519-d4e9174996dd?auto=format&fit=crop&w=900&q=80" alt="Priprema testa u pekari" loading="lazy"><span>04 / Veština zanata</span></button>
-          <button class="gallery-item reveal" data-full="https://images.unsplash.com/photo-1608198093002-ad4e005484ef?auto=format&fit=crop&w=1800&q=90" aria-label="Uvećaj fotografiju peciva"><img src="https://images.unsplash.com/photo-1608198093002-ad4e005484ef?auto=format&fit=crop&w=900&q=80" alt="Raznovrsno sveže pecivo" loading="lazy"><span>05 / Izbor za svaki dan</span></button>
-        </div>
-      </div>
-    </section>
+        <nav class="nav container" aria-label="Glavna navigacija">
 
-    <section class="reviews section-pad">
-      <div class="container">
-        <div class="center-heading reveal"><p class="eyebrow"><span></span> LEPA REČ SE DALEKO ČUJE</p><h2>Reči naših <em>kupaca.</em></h2><p>Primeri izgleda utisaka — demonstracioni sadržaj.</p></div>
-        <div class="review-grid">
-          <article class="review-card reveal"><div class="stars" aria-label="Pet od pet zvezdica">★★★★★</div><p>„Hleb je uvek svež, a miris iz pekare me svaki put podseti zašto volim male lokalne radnje.“</p><div class="review-person"><span>J</span><div><b>Jelena M.</b><small>Demonstraciona recenzija</small></div></div></article>
-          <article class="review-card review-featured reveal"><div class="stars" aria-label="Pet od pet zvezdica">★★★★★</div><p>„Kroasani su fantastični — hrskavi spolja, mekani iznutra. Uvek se vratim po još jedan.“</p><div class="review-person"><span>M</span><div><b>Marko P.</b><small>Demonstraciona recenzija</small></div></div></article>
-          <article class="review-card reveal"><div class="stars" aria-label="Pet od pet zvezdica">★★★★★</div><p>„Prijatna usluga i odličan izbor. Posebno volim njihove kiflice, baš imaju ukus domaćeg.“</p><div class="review-person"><span>A</span><div><b>Andrijana S.</b><small>Demonstraciona recenzija</small></div></div></article>
-        </div>
-      </div>
-    </section>
+            <!-- LOGO -->
 
-    <section class="contact section-pad" id="kontakt">
-      <div class="container contact-grid">
-        <div class="contact-info reveal"><p class="eyebrow light"><span></span> SVRATITE DO NAS</p><h2>Posetite <em>nas.</em></h2><p class="contact-lead">Najlepši razgovori počinju uz nešto toplo i sveže. Radujemo se vašoj poseti.</p>
-          <div class="contact-details">
-            <div><span class="detail-icon">⌖</span><p><small>ADRESA</small><b>[Unesite adresu]</b></p></div>
-            <div><span class="detail-icon">☎</span><p><small>TELEFON</small><b><a href="tel:+381000000000">[Unesite broj telefona]</a></b></p></div>
-            <div><span class="detail-icon">✉</span><p><small>E-POŠTA</small><b><a href="mailto:info@mojapekara.rs">[Unesite e-mail adresu]</a></b></p></div>
-            <div><span class="detail-icon">◷</span><p><small>RADNO VREME</small><b>[Unesite radno vreme]</b></p></div>
-          </div>
-          <div class="map-placeholder"><span>⌖</span><b>Ovde se nalazi vaša pekara</b><small>Povežite Google Maps umetanjem koda mape.</small></div>
-        </div>
-        <div class="contact-form-wrap reveal"><p class="eyebrow"><span></span> PIŠITE NAM</p><h3>Imate pitanje?<br><em>Tu smo za vas.</em></h3>
-          <form id="contact-form" novalidate>
-            <label for="name">Ime i prezime</label><input id="name" name="name" autocomplete="name" required minlength="2" placeholder="Vaše ime i prezime">
-            <div class="form-row"><div><label for="email">E-mail adresa</label><input id="email" name="email" type="email" autocomplete="email" required placeholder="vas@email.com"></div><div><label for="phone">Broj telefona</label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+381..."></div></div>
-            <label for="message">Vaša poruka</label><textarea id="message" name="message" rows="4" required minlength="10" placeholder="Kako možemo da vam pomognemo?"></textarea>
-            <button class="button button-dark" type="submit">Pošalji poruku <span>↗</span></button>
-            <p class="form-note" id="form-status" role="status">Forma trenutno prikazuje potvrdu u pregledaču. Za stvarno slanje povežite je sa serverskom uslugom.</p>
-          </form>
-        </div>
-      </div>
-    </section>
-  </main>
+            <a class="brand" href="#vrh" aria-label="Moja Pekara - početna">
 
-  <footer class="footer">
-    <div class="container footer-main">
-      <a class="brand footer-brand" href="#vrh"><span class="brand-mark">M<span>·</span>P</span><span class="brand-name">MOJA <b>PEKARA</b><small>OD SRCA, SVAKOG DANA</small></span></a>
-      <p>Dobri ukusi. Iskreni sastojci.<br>Svaki dan, iz srca naše pekare.</p>
-      <div class="footer-nav"><b>ISTRAŽITE</b><a href="#o-nama">Naša priča</a><a href="#ponuda">Ponuda</a><a href="#galerija">Galerija</a><a href="#kontakt">Kontakt</a></div>
-      <div class="footer-social"><b>PRATITE NAS</b><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">Instagram ↗</a><a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">Facebook ↗</a></div>
+                <span class="brand-mark">
+                    M<span>·</span>P
+                </span>
+
+                <span class="brand-name">
+                    MOJA <b>PEKARA</b>
+
+                    <small>
+                        OD SRCA, SVAKOG DANA
+                    </small>
+                </span>
+
+            </a>
+
+
+            <!-- MOBILNI MENI -->
+
+            <button
+                class="menu-toggle"
+                type="button"
+                aria-label="Otvori meni"
+                aria-expanded="false"
+                aria-controls="nav-links">
+
+                <span></span>
+                <span></span>
+
+            </button>
+
+
+            <!-- LINKOVI NAVIGACIJE -->
+
+            <div class="nav-links" id="nav-links">
+
+                <a href="#vrh">Početna</a>
+
+                <a href="#o-nama">O nama</a>
+
+                <a href="#ponuda">Proizvodi</a>
+
+                <a href="#galerija">Galerija</a>
+
+                <a href="#kontakt">Kontakt</a>
+
+
+                <a class="nav-cta" href="#ponuda">
+
+                    Pogledajte ponudu
+
+                    <span>↗</span>
+
+                </a>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+
+    <main id="glavni-sadrzaj">
+
+
+        <!-- =====================================
+             POČETNA SEKCIJA - HERO
+        ====================================== -->
+
+        <section class="hero">
+
+            <!-- GLAVNA FOTOGRAFIJA -->
+
+            <div
+                class="hero-photo"
+                role="img"
+                aria-label="Sveže pečen hleb u tradicionalnoj pekari">
+            </div>
+
+
+            <!-- TAMNI PRELAZ PREKO FOTOGRAFIJE -->
+
+            <div class="hero-shade"></div>
+
+
+            <!-- SADRŽAJ -->
+
+            <div class="container hero-content">
+
+                <p class="eyebrow light">
+
+                    <span></span>
+
+                    DOBRO DOŠLI U MOJU PEKARU
+
+                </p>
+
+
+                <h1>
+
+                    Miris svežine.
+
+                    <br>
+
+                    <em>Ukus tradicije.</em>
+
+                </h1>
+
+
+                <p class="hero-copy">
+
+                    Svaki dan za vas pripremamo sveže pecivo,
+                    mirisni hleb i neodoljive poslastice,
+                    sa posebnom pažnjom prema svakom detalju.
+
+                </p>
+
+
+                <!-- DUGMAD -->
+
+                <div class="hero-actions">
+
+                    <a class="button button-light" href="#ponuda">
+
+                        Pogledajte našu ponudu
+
+                        <span>↗</span>
+
+                    </a>
+
+
+                    <a class="text-link light-link" href="#o-nama">
+
+                        Upoznajte našu priču
+
+                        <span>→</span>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- DODATNI DETALJ -->
+
+            <div class="hero-note">
+
+                <span class="note-line"></span>
+
+                <span>
+                    SVEŽE PRIPREMLJENO
+                    <br>
+                    SVAKOG JUTRA
+                </span>
+
+            </div>
+
+
+            <!-- SKROL DUGME -->
+
+            <a
+                class="scroll-cue"
+                href="#o-nama"
+                aria-label="Pređi na sledeću sekciju">
+
+                ↓
+
+            </a>
+
+        </section>
+
+
+
+        <!-- =====================================
+             O NAMA - NAŠA PRIČA
+        ====================================== -->
+
+        <section class="intro section-pad" id="o-nama">
+
+            <div class="container intro-grid">
+
+
+                <!-- FOTOGRAFIJA -->
+
+                <div class="intro-visual reveal">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=1000&q=85"
+                        alt="Sveže pripremljeno pekarsko pecivo"
+                        loading="lazy"
+                        decoding="async">
+
+
+                    <!-- UKRASNI KRUG -->
+
+                    <div class="image-stamp">
+
+                        <span>OD</span>
+
+                        <strong>2008.</strong>
+
+                        <span>SA VAMA</span>
+
+                    </div>
+
+
+                    <span class="image-caption">
+
+                        Mali trenuci. Veliki ukusi.
+
+                    </span>
+
+                </div>
+
+
+
+                <!-- TEKST -->
+
+                <div class="intro-copy reveal">
+
+                    <p class="eyebrow">
+
+                        <span></span>
+
+                        NAŠA PRIČA
+
+                    </p>
+
+
+                    <h2>
+
+                        Više od pekare.
+
+                        <br>
+
+                        <em>Naša svakodnevna tradicija.</em>
+
+                    </h2>
+
+
+                    <p class="lead">
+
+                        Verujemo da se najbolji dani često
+                        rađaju uz miris tek pečenog hleba.
+
+                    </p>
+
+
+                    <p>
+
+                        U Mojoj Pekari svaki dan počinje rano,
+                        uz pažljivo mešenje testa, proverene
+                        recepte i odabrane sastojke.
+
+                        Spoj tradicionalnog pekarskog zanata
+                        i iskrene posvećenosti kvalitetu čini
+                        da svaki zalogaj ima svoj karakter.
+
+                    </p>
+
+
+                    <p>
+
+                        Ne pravimo samo hleb i pecivo —
+                        stvaramo male svakodnevne rituale
+                        kojima se naši komšije i prijatelji
+                        rado vraćaju.
+
+                    </p>
+
+
+                    <a class="under-link" href="#kontakt">
+
+                        Svratite da se upoznamo
+
+                        <span>↗</span>
+
+                    </a>
+
+
+                    <div class="signature">
+
+                        Sa ljubavlju,
+
+                        <b>Moja Pekara</b>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================
+             PROIZVODI - NAŠA PONUDA
+        ====================================== -->
+
+        <section class="products section-pad" id="ponuda">
+
+            <div class="container">
+
+
+                <!-- NASLOV SEKCIJE -->
+
+                <div class="section-heading reveal">
+
+                    <div>
+
+                        <p class="eyebrow">
+
+                            <span></span>
+
+                            IZ NAŠE PEĆI
+
+                        </p>
+
+
+                        <h2>
+
+                            Dobro jutro
+
+                            <br>
+
+                            <em>počinje ovde.</em>
+
+                        </h2>
+
+                    </div>
+
+
+                    <p>
+
+                        Od prvog jutarnjeg hleba do slatkog
+                        zalogaja za kraj dana — pronađite
+                        nešto što će vam ulepšati trenutak.
+
+                    </p>
+
+                </div>
+
+
+
+                <!-- FILTERI PROIZVODA -->
+
+                <div
+                    class="filter-bar reveal"
+                    role="group"
+                    aria-label="Filtriraj proizvode">
+
+
+                    <button
+                        class="filter active"
+                        type="button"
+                        data-filter="sve"
+                        aria-pressed="true">
+
+                        Sve zajedno
+
+                        <span>08</span>
+
+                    </button>
+
+
+                    <button
+                        class="filter"
+                        type="button"
+                        data-filter="hleb"
+                        aria-pressed="false">
+
+                        Hleb
+
+                    </button>
+
+
+                    <button
+                        class="filter"
+                        type="button"
+                        data-filter="pecivo"
+                        aria-pressed="false">
+
+                        Pecivo
+
+                    </button>
+
+
+                    <button
+                        class="filter"
+                        type="button"
+                        data-filter="slatko"
+                        aria-pressed="false">
+
+                        Slatki program
+
+                    </button>
+
+
+                    <button
+                        class="filter"
+                        type="button"
+                        data-filter="specijaliteti"
+                        aria-pressed="false">
+
+                        Specijaliteti
+
+                    </button>
+
+                </div>
+
+
+
+                <!-- PROIZVODI SE UBACUJU POMOĆU JAVASCRIPTA -->
+
+                <div
+                    class="product-grid"
+                    id="product-grid"
+                    aria-live="polite">
+
+                </div>
+
+
+                <p class="price-note">
+
+                    Cene su izražene u dinarima.
+                    Ponuda i dostupnost mogu se razlikovati tokom dana.
+
+                </p>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================
+             ZAŠTO BAŠ MI?
+        ====================================== -->
+
+        <section class="why section-pad">
+
+            <div class="container">
+
+
+                <!-- NASLOV -->
+
+                <div class="center-heading reveal">
+
+                    <p class="eyebrow light">
+
+                        <span></span>
+
+                        MALI DETALJI, VELIKA RAZLIKA
+
+                    </p>
+
+
+                    <h2>
+
+                        Zašto baš <em>mi?</em>
+
+                    </h2>
+
+
+                    <p>
+
+                        Dobrota se prepoznaje u svakom zalogaju.
+
+                    </p>
+
+                </div>
+
+
+
+                <!-- PREDNOSTI -->
+
+                <div class="benefits">
+
+
+                    <article class="benefit reveal">
+
+                        <span class="benefit-no">
+                            01
+                        </span>
+
+                        <div class="benefit-icon">
+                            ✳
+                        </div>
+
+                        <h3>
+                            Sveže svakog dana
+                        </h3>
+
+                        <p>
+                            Naši proizvodi pripremaju se svakodnevno
+                            kako bi do vas stigli sveži i ukusni.
+                        </p>
+
+                    </article>
+
+
+
+                    <article class="benefit reveal">
+
+                        <span class="benefit-no">
+                            02
+                        </span>
+
+                        <div class="benefit-icon">
+                            ◇
+                        </div>
+
+                        <h3>
+                            Pažljivo birani sastojci
+                        </h3>
+
+                        <p>
+                            Koristimo kvalitetne sastojke
+                            i vodimo računa o svakom detalju.
+                        </p>
+
+                    </article>
+
+
+
+                    <article class="benefit reveal">
+
+                        <span class="benefit-no">
+                            03
+                        </span>
+
+                        <div class="benefit-icon">
+                            ⌂
+                        </div>
+
+                        <h3>
+                            Tradicija i kvalitet
+                        </h3>
+
+                        <p>
+                            Negujemo proverene recepte i ukuse
+                            koji bude lepe uspomene.
+                        </p>
+
+                    </article>
+
+
+
+                    <article class="benefit reveal">
+
+                        <span class="benefit-no">
+                            04
+                        </span>
+
+                        <div class="benefit-icon">
+                            ♡
+                        </div>
+
+                        <h3>
+                            Ljubazna usluga
+                        </h3>
+
+                        <p>
+                            Svaki kupac zaslužuje prijatno iskustvo,
+                            toplu reč i osmeh.
+                        </p>
+
+                    </article>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================
+             GALERIJA
+        ====================================== -->
+
+        <section class="gallery section-pad" id="galerija">
+
+            <div class="container">
+
+
+                <!-- NASLOV -->
+
+                <div class="section-heading reveal">
+
+                    <div>
+
+                        <p class="eyebrow">
+
+                            <span></span>
+
+                            ZAVIRITE U NAŠ SVET
+
+                        </p>
+
+
+                        <h2>
+
+                            Ukusi koji
+
+                            <br>
+
+                            <em>govore sami.</em>
+
+                        </h2>
+
+                    </div>
+
+
+                    <p>
+
+                        Mirisna korica, nežni slojevi i pažnja
+                        u svakom detalju.
+
+                        Pogledajte šta se svakog dana
+                        dešava u našoj pekari.
+
+                    </p>
+
+                </div>
+
+
+
+                <!-- FOTOGRAFIJE -->
+
+                <div class="gallery-grid">
+
+
+                    <!-- SLIKA 1 -->
+
+                    <button
+                        class="gallery-item gallery-tall reveal"
+                        type="button"
+                        data-full="https://images.unsplash.com/photo-1575334061747-0a025e28b430?auto=format&fit=crop&w=1800&q=90"
+                        aria-label="Uvećaj fotografiju hleba">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1575334061747-0a025e28b430?auto=format&fit=crop&w=900&q=85"
+                            alt="Sveže pečen hleb"
+                            loading="lazy"
+                            decoding="async">
+
+                        <span>
+                            01 / Hleb iz naše peći
+                        </span>
+
+                    </button>
+
+
+
+                    <!-- SLIKA 2 -->
+
+                    <button
+                        class="gallery-item reveal"
+                        type="button"
+                        data-full="https://images.unsplash.com/photo-1677740929724-1aa2dc110721?auto=format&fit=crop&w=1800&q=90"
+                        aria-label="Uvećaj fotografiju kroasana">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1677740929724-1aa2dc110721?auto=format&fit=crop&w=900&q=85"
+                            alt="Sveži kroasani"
+                            loading="lazy"
+                            decoding="async">
+
+                        <span>
+                            02 / Jutarnje pecivo
+                        </span>
+
+                    </button>
+
+
+
+                    <!-- SLIKA 3 -->
+
+                    <button
+                        class="gallery-item reveal"
+                        type="button"
+                        data-full="https://images.unsplash.com/photo-1624351773837-115602b18295?auto=format&fit=crop&w=1800&q=90"
+                        aria-label="Uvećaj fotografiju kolača">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1624351773837-115602b18295?auto=format&fit=crop&w=900&q=85"
+                            alt="Čokoladni kolač"
+                            loading="lazy"
+                            decoding="async">
+
+                        <span>
+                            03 / Slatki trenuci
+                        </span>
+
+                    </button>
+
+
+
+                    <!-- SLIKA 4 -->
+
+                    <button
+                        class="gallery-item reveal"
+                        type="button"
+                        data-full="https://images.unsplash.com/photo-1507652313519-d4e9174996dd?auto=format&fit=crop&w=1800&q=90"
+                        aria-label="Uvećaj fotografiju pripreme peciva">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1507652313519-d4e9174996dd?auto=format&fit=crop&w=900&q=85"
+                            alt="Priprema pekarskih proizvoda"
+                            loading="lazy"
+                            decoding="async">
+
+                        <span>
+                            04 / Veština zanata
+                        </span>
+
+                    </button>
+
+
+
+                    <!-- SLIKA 5 -->
+
+                    <button
+                        class="gallery-item reveal"
+                        type="button"
+                        data-full="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=1800&q=90"
+                        aria-label="Uvećaj fotografiju peciva">
+
+                        <img
+                            src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=85"
+                            alt="Raznovrsno sveže pecivo"
+                            loading="lazy"
+                            decoding="async">
+
+                        <span>
+                            05 / Izbor za svaki dan
+                        </span>
+
+                    </button>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================
+             UTISCI KUPACA
+        ====================================== -->
+
+        <section class="reviews section-pad">
+
+            <div class="container">
+
+
+                <!-- NASLOV -->
+
+                <div class="center-heading reveal">
+
+                    <p class="eyebrow">
+
+                        <span></span>
+
+                        LEPA REČ SE DALEKO ČUJE
+
+                    </p>
+
+
+                    <h2>
+
+                        Reči naših <em>kupaca.</em>
+
+                    </h2>
+
+
+                    <p>
+
+                        Primeri izgleda utisaka — demonstracioni sadržaj.
+
+                    </p>
+
+                </div>
+
+
+
+                <!-- RECENZIJE -->
+
+                <div class="review-grid">
+
+
+                    <!-- RECENZIJA 1 -->
+
+                    <article class="review-card reveal">
+
+                        <div
+                            class="stars"
+                            aria-label="Pet od pet zvezdica">
+
+                            ★★★★★
+
+                        </div>
+
+
+                        <p>
+
+                            „Hleb je uvek svež, a miris iz pekare
+                            me svaki put podseti zašto volim
+                            male lokalne radnje.“
+
+                        </p>
+
+
+                        <div class="review-person">
+
+                            <span>J</span>
+
+                            <div>
+
+                                <b>Jelena M.</b>
+
+                                <small>
+                                    Demonstraciona recenzija
+                                </small>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+
+                    <!-- RECENZIJA 2 -->
+
+                    <article class="review-card review-featured reveal">
+
+                        <div
+                            class="stars"
+                            aria-label="Pet od pet zvezdica">
+
+                            ★★★★★
+
+                        </div>
+
+
+                        <p>
+
+                            „Kroasani su fantastični —
+                            hrskavi spolja, mekani iznutra.
+                            Uvek se vratim po još jedan.“
+
+                        </p>
+
+
+                        <div class="review-person">
+
+                            <span>M</span>
+
+                            <div>
+
+                                <b>Marko P.</b>
+
+                                <small>
+                                    Demonstraciona recenzija
+                                </small>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+
+                    <!-- RECENZIJA 3 -->
+
+                    <article class="review-card reveal">
+
+                        <div
+                            class="stars"
+                            aria-label="Pet od pet zvezdica">
+
+                            ★★★★★
+
+                        </div>
+
+
+                        <p>
+
+                            „Prijatna usluga i odličan izbor.
+                            Posebno volim njihove kiflice,
+                            baš imaju ukus domaćeg.“
+
+                        </p>
+
+
+                        <div class="review-person">
+
+                            <span>A</span>
+
+                            <div>
+
+                                <b>Andrijana S.</b>
+
+                                <small>
+                                    Demonstraciona recenzija
+                                </small>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================
+             KONTAKT
+        ====================================== -->
+
+        <section class="contact section-pad" id="kontakt">
+
+            <div class="container contact-grid">
+
+
+                <!-- KONTAKT INFORMACIJE -->
+
+                <div class="contact-info reveal">
+
+                    <p class="eyebrow light">
+
+                        <span></span>
+
+                        SVRATITE DO NAS
+
+                    </p>
+
+
+                    <h2>
+
+                        Posetite <em>nas.</em>
+
+                    </h2>
+
+
+                    <p class="contact-lead">
+
+                        Najlepši razgovori počinju uz nešto
+                        toplo i sveže.
+
+                        Radujemo se vašoj poseti.
+
+                    </p>
+
+
+
+                    <!-- ADRESA, TELEFON, E-MAIL, RADNO VREME -->
+
+                    <div class="contact-details">
+
+
+                        <!-- ADRESA -->
+
+                        <div>
+
+                            <span class="detail-icon">
+                                ⌖
+                            </span>
+
+                            <p>
+
+                                <small>ADRESA</small>
+
+                                <b>[Unesite adresu]</b>
+
+                            </p>
+
+                        </div>
+
+
+
+                        <!-- TELEFON -->
+
+                        <div>
+
+                            <span class="detail-icon">
+                                ☎
+                            </span>
+
+                            <p>
+
+                                <small>TELEFON</small>
+
+                                <b>
+
+                                    <a href="tel:+381000000000">
+                                        [Unesite broj telefona]
+                                    </a>
+
+                                </b>
+
+                            </p>
+
+                        </div>
+
+
+
+                        <!-- E-MAIL -->
+
+                        <div>
+
+                            <span class="detail-icon">
+                                ✉
+                            </span>
+
+                            <p>
+
+                                <small>E-POŠTA</small>
+
+                                <b>
+
+                                    <a href="mailto:info@mojapekara.rs">
+                                        [Unesite e-mail adresu]
+                                    </a>
+
+                                </b>
+
+                            </p>
+
+                        </div>
+
+
+
+                        <!-- RADNO VREME -->
+
+                        <div>
+
+                            <span class="detail-icon">
+                                ◷
+                            </span>
+
+                            <p>
+
+                                <small>RADNO VREME</small>
+
+                                <b>[Unesite radno vreme]</b>
+
+                            </p>
+
+                        </div>
+
+
+                    </div>
+
+
+
+                    <!-- GOOGLE MAPS MESTO -->
+
+                    <div class="map-placeholder">
+
+                        <span>⌖</span>
+
+                        <b>
+                            Ovde se nalazi vaša pekara
+                        </b>
+
+                        <small>
+                            Povežite Google Maps umetanjem koda mape.
+                        </small>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- KONTAKT FORMA -->
+
+                <div class="contact-form-wrap reveal">
+
+
+                    <p class="eyebrow">
+
+                        <span></span>
+
+                        PIŠITE NAM
+
+                    </p>
+
+
+                    <h3>
+
+                        Imate pitanje?
+
+                        <br>
+
+                        <em>Tu smo za vas.</em>
+
+                    </h3>
+
+
+
+                    <form id="contact-form" novalidate>
+
+
+                        <!-- IME -->
+
+                        <label for="name">
+                            Ime i prezime
+                        </label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            autocomplete="name"
+                            required
+                            minlength="2"
+                            placeholder="Vaše ime i prezime">
+
+
+
+                        <!-- E-MAIL I TELEFON -->
+
+                        <div class="form-row">
+
+
+                            <div>
+
+                                <label for="email">
+                                    E-mail adresa
+                                </label>
+
+                                <input
+                                    type="email"
+                                    id="email"
+                                    name="email"
+                                    autocomplete="email"
+                                    required
+                                    placeholder="vas@email.com">
+
+                            </div>
+
+
+
+                            <div>
+
+                                <label for="phone">
+                                    Broj telefona
+                                </label>
+
+                                <input
+                                    type="tel"
+                                    id="phone"
+                                    name="phone"
+                                    autocomplete="tel"
+                                    placeholder="+381...">
+
+                            </div>
+
+
+                        </div>
+
+
+
+                        <!-- PORUKA -->
+
+                        <label for="message">
+                            Vaša poruka
+                        </label>
+
+                        <textarea
+                            id="message"
+                            name="message"
+                            rows="4"
+                            required
+                            minlength="10"
+                            placeholder="Kako možemo da vam pomognemo?"></textarea>
+
+
+
+                        <!-- DUGME -->
+
+                        <button
+                            class="button button-dark"
+                            type="submit">
+
+                            Pošalji poruku
+
+                            <span>↗</span>
+
+                        </button>
+
+
+
+                        <!-- OBAVEŠTENJE -->
+
+                        <p
+                            class="form-note"
+                            id="form-status"
+                            role="status">
+
+                            Forma trenutno prikazuje potvrdu u pregledaču.
+                            Za stvarno slanje povežite je sa serverskom uslugom.
+
+                        </p>
+
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- =====================================
+         PODNOŽJE SAJTA
+    ====================================== -->
+
+    <footer class="footer">
+
+        <div class="container footer-main">
+
+
+            <!-- LOGO -->
+
+            <a class="brand footer-brand" href="#vrh">
+
+                <span class="brand-mark">
+
+                    M<span>·</span>P
+
+                </span>
+
+
+                <span class="brand-name">
+
+                    MOJA <b>PEKARA</b>
+
+                    <small>
+                        OD SRCA, SVAKOG DANA
+                    </small>
+
+                </span>
+
+            </a>
+
+
+
+            <!-- OPIS -->
+
+            <p>
+
+                Dobri ukusi. Iskreni sastojci.
+
+                <br>
+
+                Svaki dan, iz srca naše pekare.
+
+            </p>
+
+
+
+            <!-- LINKOVI -->
+
+            <div class="footer-nav">
+
+                <b>ISTRAŽITE</b>
+
+                <a href="#o-nama">
+                    Naša priča
+                </a>
+
+                <a href="#ponuda">
+                    Ponuda
+                </a>
+
+                <a href="#galerija">
+                    Galerija
+                </a>
+
+                <a href="#kontakt">
+                    Kontakt
+                </a>
+
+            </div>
+
+
+
+            <!-- DRUŠTVENE MREŽE -->
+
+            <div class="footer-social">
+
+                <b>PRATITE NAS</b>
+
+                <a
+                    href="https://www.instagram.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Instagram">
+
+                    Instagram ↗
+
+                </a>
+
+
+                <a
+                    href="https://www.facebook.com/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Facebook">
+
+                    Facebook ↗
+
+                </a>
+
+            </div>
+
+
+        </div>
+
+
+
+        <!-- DONJI DEO PODNOŽJA -->
+
+        <div class="container footer-bottom">
+
+            <span>
+
+                © <span id="year"></span>
+
+                Moja Pekara. Sva prava zadržana.
+
+            </span>
+
+
+            <a href="#vrh">
+
+                Nazad na vrh ↑
+
+            </a>
+
+
+            <span>
+
+                Sa pažnjom, svakog dana.
+
+            </span>
+
+        </div>
+
+    </footer>
+
+
+
+    <!-- =====================================
+         GALERIJA - UVEĆANI PRIKAZ
+    ====================================== -->
+
+    <div
+        class="lightbox"
+        id="lightbox"
+        role="dialog"
+        aria-modal="true"
+        aria-label="Uvećana fotografija"
+        hidden>
+
+
+        <!-- ZATVARANJE -->
+
+        <button
+            class="lightbox-close"
+            type="button"
+            aria-label="Zatvori fotografiju">
+
+            >
+
+        </button>
+
+
+
+        <!-- PRETHODNA SLIKA -->
+
+        <button
+            class="lightbox-prev"
+            type="button"
+            aria-label="Prethodna fotografija">
+
+            >
+
+        </button>
+
+
+
+        <!-- FOTOGRAFIJA -->
+
+        <img
+            src=""
+            alt="">
+
+
+
+        <!-- SLEDEĆA SLIKA -->
+
+        <button
+            class="lightbox-next"
+            type="button"
+            aria-label="Sledeća fotografija">
+
+            >
+
+        </button>
+
+
     </div>
-    <div class="container footer-bottom"><span>© <span id="year"></span> Moja Pekara. Sva prava zadržana.</span><a href="#vrh">Nazad na vrh ↑</a><span>Sa pažnjom, svakog dana.</span></div>
-  </footer>
 
-  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Uvećana fotografija" hidden><button class="lightbox-close" aria-label="Zatvori fotografiju">×</button><button class="lightbox-prev" aria-label="Prethodna fotografija">‹</button><img src="" alt=""><button class="lightbox-next" aria-label="Sledeća fotografija">›</button></div>
+
 </body>
+
 </html>
