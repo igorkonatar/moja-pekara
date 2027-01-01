@@ -744,51 +744,118 @@ document.addEventListener("keydown", function (event) {
 
 
 /* =========================================
-   10. KONTAKT FORMA
+   10. SLANJE E-MAIL PORUKA - EMAILJS
 ========================================= */
+
+// Podaci sa EmailJS naloga.
+
+const EMAILJS_PUBLIC_KEY = "lgTWhvx-ayHqzwUKR";
+
+const EMAILJS_SERVICE_ID = "service_2qg1hxb";
+
+const EMAILJS_TEMPLATE_ID = "template_2sfz86s";
+
+
+// Povezivanje sa EmailJS nalogom.
+
+emailjs.init({
+    publicKey: EMAILJS_PUBLIC_KEY
+});
+
+
+// Pronalaženje kontakt forme.
 
 const contactForm = document.querySelector("#contact-form");
 
 const formStatus = document.querySelector("#form-status");
 
-
-if (contactForm && formStatus) {
-
-    contactForm.addEventListener("submit", function (event) {
-
-        // Sprečavanje podrazumevanog slanja forme.
-
-        event.preventDefault();
+const submitButton = contactForm.querySelector(
+    'button[type="submit"]'
+);
 
 
-        formStatus.classList.remove("success");
+// Funkcija za slanje poruke.
+
+contactForm.addEventListener("submit", async function(event) {
+
+    // Sprečavanje standardnog slanja forme.
+
+    event.preventDefault();
 
 
-        // Provera ispravnosti unetih podataka.
+    // Provera unetih podataka.
 
-        if (!contactForm.checkValidity()) {
+    if (!contactForm.checkValidity()) {
 
-            contactForm.reportValidity();
-
-            formStatus.textContent =
-                "Proverite označena polja i pokušajte ponovo.";
-
-            return;
-
-        }
-
-
-        // Provera je uspešna, ali backend nije povezan.
+        contactForm.reportValidity();
 
         formStatus.textContent =
-            "Podaci su ispravni, ali poruka još nije poslata. " +
-            "Za stvarno slanje potrebno je povezati serversku uslugu.";
+            "Molimo vas da pravilno popunite sva obavezna polja.";
+
+        return;
+
+    }
 
 
-    });
+    // Sprečavanje višestrukog klika.
 
-}
+    submitButton.disabled = true;
 
+    submitButton.textContent = "Slanje u toku...";
+
+
+    formStatus.classList.remove("success");
+
+    formStatus.textContent =
+        "Vaša poruka se šalje. Molimo sačekajte.";
+
+
+    try {
+
+        // Slanje podataka putem EmailJS servisa.
+
+        await emailjs.sendForm(
+            EMAILJS_SERVICE_ID,
+            EMAILJS_TEMPLATE_ID,
+            contactForm
+        );
+
+
+        // Poruka je uspešno poslata.
+
+        formStatus.textContent =
+            "Uspešno ste poslali poruku! Hvala što ste nas kontaktirali.";
+
+        formStatus.classList.add("success");
+
+
+        // Brisanje unetih podataka iz forme.
+
+        contactForm.reset();
+
+
+    } catch (error) {
+
+        // Prikaz greške ako slanje nije uspelo.
+
+        console.error("Greška prilikom slanja:", error);
+
+        formStatus.textContent =
+            "Došlo je do greške prilikom slanja. " +
+            "Pokušajte ponovo ili nas kontaktirajte telefonom.";
+
+    } finally {
+
+        // Vraćanje dugmeta u početno stanje.
+
+        submitButton.disabled = false;
+
+        submitButton.innerHTML =
+            'Pošalji poruku <span>↗</span>';
+
+    }
+
+});
 
 /* =========================================
    11. AUTOMATSKA GODINA U PODNOŽJU
