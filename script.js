@@ -67,7 +67,7 @@ const products = [
         category: "pecivo",
         label: "Pecivo",
         description: "Mekane, mirisne i idealne za svaki deo dana.",
-        image: "https://images.unsplash.com/photo-1608198093002-ad4e005484ef?auto=format&fit=crop&w=700&q=85"
+        image: "slike/kiflice.jpg"
     },
 
     {
