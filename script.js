@@ -838,11 +838,14 @@ contactForm.addEventListener("submit", async function(event) {
 
         // Prikaz greške ako slanje nije uspelo.
 
-        console.error("Greška prilikom slanja:", error);
+        console.error("EMAILJS GREŠKA:", error);
+
+        console.log("Status:", error.status);
+
+        console.log("Detalji:", error.text);
 
         formStatus.textContent =
-            "Došlo je do greške prilikom slanja. " +
-            "Pokušajte ponovo ili nas kontaktirajte telefonom.";
+            "Poruka nije poslata. Proverite konzolu pregledača.";
 
     } finally {
 
